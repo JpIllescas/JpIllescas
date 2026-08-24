@@ -1,6 +1,6 @@
 # JpIllescas
 
-> Products, launches, and builder momentum.
+> Memorable developer positioning.
 
 ## Header
 
@@ -10,6 +10,20 @@ Hi, I'm **JpIllescas**. This README shares what I'm building, the tools I use, a
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=JpIllescas&theme=github-dark&mode=light" />
     <img src="https://www.gitskins.com/api/section/hero?username=JpIllescas&theme=github-dark" alt="JpIllescas hero section" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=JpIllescas&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/about?username=JpIllescas&theme=github-dark" alt="JpIllescas about section" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=JpIllescas&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=JpIllescas&theme=github-dark" alt="JpIllescas stats section" />
   </picture>
 </p>
 ## About Me
