@@ -1,0 +1,76 @@
+{
+  "username": "JpIllescas",
+  "shortName": "JPABLO",
+  "fullName": "José Pablo Illescas",
+  "role": "Full-stack developer building real systems for public institutions",
+  "location": "Guatemala",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "size": 1,
+      "oval": { "cx": 0.5, "cy": 0.57, "rx": 0.37, "ry": 0.45 }
+    }
+  },
+  "about": [
+    { "message": "Building BookMind: AI-guided book study for Guatemalan students", "date": "Dec 2026" },
+    { "message": "Learning ML pipelines with scikit-learn and FastAPI", "date": "Oct 2026" },
+    { "message": "Shipped the reservations system for the Municipalidad de La Antigua Guatemala", "date": "Sep 2026" },
+    { "message": "Started writing code: C++ basics", "date": "Feb 2023" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Vue", "icon": "vuedotjs" },
+    { "name": "Nuxt", "icon": "nuxt" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "AWS", "icon": "aws" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "bookmind-app",
+      "url": "https://github.com/JpIllescas/bookmind-app",
+      "description": "EdTech platform to study books through conversation, summaries and flashcards.",
+      "language": "TypeScript",
+      "tags": ["Angular", "NestJS", "AI"]
+    },
+    {
+      "name": "bookmind-ml",
+      "url": "https://github.com/JpIllescas/bookmind-ml",
+      "description": "Classifier that predicts a document's subject and reading level for BookMind.",
+      "language": "Python",
+      "tags": ["scikit-learn", "FastAPI"]
+    },
+    {
+      "name": "ProyectoDB",
+      "url": "https://github.com/JpIllescas/ProyectoDB",
+      "description": "Microservices that work across several databases, with a backup if one fails.",
+      "language": "JavaScript",
+      "tags": ["Microservices", "Databases"]
+    },
+    {
+      "name": "gps-frontend",
+      "url": "https://github.com/JpIllescas/gps-frontend",
+      "description": "Vue frontend for a GPS-based web app.",
+      "language": "Vue",
+      "tags": ["Frontend", "GPS"]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/jp_illescas/",
+    "github": "https://github.com/JpIllescas",
+    "linkedin": "",
+    "email": ""
+  }
+}
