@@ -5,12 +5,12 @@
   "role": "Full-stack developer building real systems for public institutions",
   "location": "Guatemala",
   "photo": {
-    "file": "avatar.jpg",
+    "file": "avatar.png",
     "crop": {
-      "left": 0,
-      "top": 0,
-      "size": 1,
-      "oval": { "cx": 0.5, "cy": 0.57, "rx": 0.37, "ry": 0.45 }
+      "left": 0.1,
+      "top": 0.05,
+      "size": 0.9,
+      "oval": { "cx": 0.6, "cy": 0.45, "rx": 0.42, "ry": 0.42 }
     }
   },
   "about": [
